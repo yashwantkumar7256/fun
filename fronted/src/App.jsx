@@ -11,7 +11,7 @@ const App = () => {
         <Route path="/" element={<Home />} />
         <Route path="/landing" element={<Landing />} />
         <Route path="/date" element={<DatePage />} />
-      </Routes>
+      </Routes> 
     </div>
   )
 }
