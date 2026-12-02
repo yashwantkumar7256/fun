@@ -31,7 +31,7 @@ const DatePage = () => {
         "https://coaching-center-iek7.onrender.com/sm",
         formData
       );
-      alert("Submitted ❤️");
+      alert("Submitted ");
     } catch (err) {
       console.log(err);
     } finally {
